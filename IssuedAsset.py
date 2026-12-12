@@ -19,7 +19,7 @@ import dateutil.parser
 searchLimitMax200 = '200'
 HorizonInstance = 'horizon.stellar.org'
 
-def StellarIssuedAsset(queryAsset, issuerAddress, desiredDateISO8601): # '20XX-MM-DDT00:00:00Z'
+def IssuedAsset(queryAsset, issuerAddress, desiredDateISO8601): # '20XX-MM-DDT00:00:00Z'
     runtimeSequenceNumber = requests.get('https://' + HorizonInstance).json()['core_latest_ledger']
     assetholderBalancesNow = getAssetholderBalancesNow(queryAsset, issuerAddress)
     recordDateBlockHeight = getFirstBlockHeightAfterOrEqualToDate(desiredDateISO8601)
