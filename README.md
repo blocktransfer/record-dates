@@ -1,5 +1,5 @@
-# Record Dates
-Get the state of a blockchain asset's holders at some arbitrary block height.
+# Stellar Record Dates
 
-Todo: 
-- Implimentations outside of Stellar (i.e. ERC20 and the like)
+Reconstruct the balances of holders of a Stellar issued asset at a historical record date using Stellar Horizon.
+
+`StellarNonNative.py` provides the existing issued-asset balance reconstruction implementation. It has known limitations, including concurrent balance changes and incomplete coverage of claimable balances and trades; it should not be treated as an authoritative record-date snapshot without reconciliation.
